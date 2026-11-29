@@ -1,2 +1,6 @@
 # Secrets file containing API keys
 secrets.js
+# Local Cloudflare state and environment secrets
+.wrangler/
+.dev.vars*
+.env*

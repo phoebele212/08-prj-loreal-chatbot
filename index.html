@@ -3,62 +3,35 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Chat Assistant</title>
-    <link
-      href="https://fonts.googleapis.com/icon?family=Material+Icons"
-      rel="stylesheet"
-    />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;500;700&display=swap"
-      rel="stylesheet"
-    />
+    <title>Beauty Advisor | L’Oréal Paris</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" />
     <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
   </head>
-
   <body>
-    <div class="page-wrapper">
-      <!------- Header / Branding ------->
-      <header class="site-header">
-        <h1 class="site-title">Smart Product Advisor</h1>
-      </header>
-
-      <!------- Chat Area ------->
-      <main>
-        <section class="chatbox">
-          <div id="chatWindow" class="chat-window">
-            <!-- messages will be appended here via JS -->
-          </div>
-
+    <header class="site-header">
+      <img src="img/loreal-logo.png" alt="L’Oréal Paris" />
+    </header>
+    <main>
+      <h1>Beauty Advisor</h1>
+      <p class="intro">Discover L’Oréal products and build a routine that works for you.</p>
+      <section class="chatbox" aria-label="Beauty Advisor chat">
+        <div class="latest" id="latest" hidden>
+          <h2>Latest question</h2>
+          <p id="latestQuestion"></p>
+        </div>
+        <div id="chatWindow" class="chat-window" role="log" aria-label="Conversation" tabindex="0"></div>
+        <div class="composer">
+          <p id="chatStatus" role="status"></p>
           <form id="chatForm" class="chat-form">
             <label for="userInput" class="visually-hidden">Message</label>
-            <input
-              id="userInput"
-              name="userInput"
-              type="text"
-              placeholder="Ask me about products or routines…"
-              autocomplete="off"
-              required
-            />
-            <button type="submit" id="sendBtn">
-              <span class="material-icons">send</span>
-              <span class="visually-hidden">Send</span>
-            </button>
+            <input id="userInput" name="userInput" type="text"
+              placeholder="Ask about products or routines…" maxlength="800" autocomplete="off" required />
+            <button type="submit" id="sendBtn">Send</button>
           </form>
-        </section>
-      </main>
-
-      <!------- Footer Links ------->
-      <footer class="site-footer">
-        <p>&copy; 2025 Company Name. All rights reserved.</p>
-        <nav>
-          <!-- These URLs are placeholders -->
-          <a href="#">Privacy Policy</a>
-          <a href="#">Terms of Use</a>
-          <a href="#">Contact</a>
-        </nav>
-      </footer>
-    </div>
-
-    <script src="script.js"></script>
+        </div>
+      </section>
+      <footer class="site-footer">Student project · AI beauty advisor</footer>
+    </main>
   </body>
 </html>

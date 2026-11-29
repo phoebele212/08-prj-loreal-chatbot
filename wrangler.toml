@@ -1,0 +1,8 @@
+name = "loreal-chatbot"
+main = "RESOURCE_cloudflare-worker.js"
+compatibility_date = "2026-11-28"
+
+[[ratelimits]]
+name = "CHAT_RATE_LIMIT"
+namespace_id = "80491"
+simple = { limit = 8, period = 60 }
